@@ -43,6 +43,7 @@
 
                             <a class="text-light" href="https://minlaton.town" rel="external">Minlaton Town Directory</a><br>
                             <a class="text-light" href="<?=BASE_URL ?>pages/in-media.php">Yorkes Live in the Media</a><br>
+                            <a class="text-light" href="<?=BASE_URL ?>pages/sponsors.php">Yorkes Live Sponsors</a><br>
                             <a class="text-light" href="https://westburydigital.com.au/bugbounty.php">Responsible Disclosure</a>
 
 
