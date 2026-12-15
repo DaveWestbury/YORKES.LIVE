@@ -55,6 +55,7 @@
                             </h5>
                             <p>
                                 <a href="#landing" class="text-light">Top</a><br>
+                                <a class="text-light" href="https://beachesofaustralia.com.au" rel="external">Beaches of Australia</a><br>
                                 <a href="<?=BASE_URL ?>pages/privacy-policy.php" class="text-light">Yorkes Live Privacy Policy</a><br>
                                 <a href="https://policies.google.com/technologies/partner-sites?hl=en-GB&gl=uk" class="text-light">Google Analytics Privacy Policy</a>
                             </p>
